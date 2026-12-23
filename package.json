@@ -1,0 +1,10 @@
+{
+  "name": "mail7-chatgpt-prep",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Lokales Temp-Mail-Dashboard mit Mail7-Integration und ChatGPT-Registrierungslink",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": { "node": ">=18.0.0" }
+}

@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: inboxly
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: MAIL7_API_KEY
+        sync: false
+      - key: HOST
+        value: 0.0.0.0
